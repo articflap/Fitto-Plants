@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pesanan Saya · Fitto</title>
+  <meta name="theme-color" content="#6ea43d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+
+    <header class="page-header">
+      <a href="profile.html" class="icon-btn" aria-label="Back"><i class="bi bi-arrow-left"></i></a>
+      <h2>Pesanan Saya</h2>
+      <button class="icon-btn" aria-label="Cari"><i class="bi bi-search"></i></button>
+    </header>
+
+    <section class="filter-row" aria-label="Status pesanan">
+      <button class="chip chip-active">Semua</button>
+      <button class="chip">Diproses</button>
+      <button class="chip">Dikirim</button>
+      <button class="chip">Selesai</button>
+      <button class="chip">Dibatalkan</button>
+    </section>
+
+    <section class="order-list">
+      <article class="order-card">
+        <div class="order-head">
+          <div>
+            <small class="muted">#FT-2026-00482</small>
+            <b>29 Mei 2026</b>
+          </div>
+          <span class="status status-process"><i class="bi bi-clock"></i> Diproses</span>
+        </div>
+        <div class="order-body">
+          <div class="list-media small"><img src="assets/plant-fittonia.png" alt=""></div>
+          <div class="list-body">
+            <h4>Fittonia Pink + 1 lainnya</h4>
+            <small class="muted">3 item · Rp 136.000</small>
+          </div>
+        </div>
+        <div class="order-actions">
+          <a href="#" class="btn-ghost">Detail</a>
+          <a href="#" class="btn-primary small-cta">Lacak <i class="bi bi-geo-alt"></i></a>
+        </div>
+      </article>
+
+      <article class="order-card">
+        <div class="order-head">
+          <div>
+            <small class="muted">#FT-2026-00461</small>
+            <b>22 Mei 2026</b>
+          </div>
+          <span class="status status-shipped"><i class="bi bi-truck"></i> Dikirim</span>
+        </div>
+        <div class="order-body">
+          <div class="list-media small"><img src="assets/plant-cactus.png" alt=""></div>
+          <div class="list-body">
+            <h4>Cactus Set</h4>
+            <small class="muted">1 item · Rp 79.000</small>
+          </div>
+        </div>
+        <div class="order-actions">
+          <a href="#" class="btn-ghost">Detail</a>
+          <a href="#" class="btn-primary small-cta">Lacak <i class="bi bi-geo-alt"></i></a>
+        </div>
+      </article>
+
+      <article class="order-card">
+        <div class="order-head">
+          <div>
+            <small class="muted">#FT-2026-00388</small>
+            <b>5 Mei 2026</b>
+          </div>
+          <span class="status status-done"><i class="bi bi-check2-circle"></i> Selesai</span>
+        </div>
+        <div class="order-body">
+          <div class="list-media small"><img src="assets/plant-haworthia.png" alt=""></div>
+          <div class="list-body">
+            <h4>Haworthia + 2 lainnya</h4>
+            <small class="muted">3 item · Rp 165.000</small>
+          </div>
+        </div>
+        <div class="order-actions">
+          <a href="#" class="btn-ghost">Beli Lagi</a>
+          <a href="#" class="btn-primary small-cta">Beri Ulasan <i class="bi bi-star"></i></a>
+        </div>
+      </article>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
